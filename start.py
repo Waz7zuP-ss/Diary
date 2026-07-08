@@ -1,3 +1,4 @@
+#my first diary
 import datetime
 print("What do you want to do?")
 print("1- New note")
