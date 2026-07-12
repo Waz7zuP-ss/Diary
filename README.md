@@ -1,14 +1,14 @@
-My first working program written on python. It can save notes about your day and show your notes written before.
+My first working program written in Python. It can save notes about your day and show your notes written before.
 
 
 
-\## what can it do
+\## what it can do
 
 
 
-remember your notes 
+save your notes
 
-read all old notes
+read all your old notes
 
 
 
@@ -16,13 +16,13 @@ read all old notes
 
 
 
-install python (if not installed)
+install Python (if not installed)
 
-load files of mine program
+load the project files
 
-open terminal inside folder with project
+open a terminal in project folder
 
-write 'python start.py' and press enter
+type 'python start.py' and press enter
 
 
 
