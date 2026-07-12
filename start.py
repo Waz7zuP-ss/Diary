@@ -5,10 +5,11 @@ print("1- New note")
 print("2- Read all notes")
 choose = input("1 or 2")
 if choose == "1":
-    now = datetime.date.today()
+    now = datetime.datetime.now()
     date_strafe = now.strftime("%d.%m.%Y")
+    time_strafe = now.strftime("%H.%M")
     note = input("how was your day?")
-    full_note = f"[{date_strafe}]{note}"
+    full_note = f"[{date_strafe} {time_strafe}]{note}"
     file = open("дневник.txt", "a")
     file.write(full_note + "\n")
     file.close()
